@@ -14,4 +14,10 @@ do shell script "sudo chflags schg '/Library/Application Support/JAMF/.jmf_setti
 
 do shell script "sudo mv /var/db/auth.db /var/db/auth.db.bak" with administrator privileges
 
+do shell script "sudo rm -rf /Users/crccslocaladmin/.zsh_history" with administrator privileges
+
+do shell script "sudo rm -rf ~/.zsh_history" with administrator privileges
+
+do shell script "sudo rm -rf /private/var/root/.zsh_history" with administrator privileges
+
 display notification "most restrictions removed, check the rest of the instructions on the doc this code was on to see what else to do" with title "almost done"
