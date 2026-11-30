@@ -7,7 +7,7 @@
 ---
 # -mac address changer-
 
-### ```bash -c "$(curl -fsSL https://raw.githubusercontent.com/sudorayen/mac-tool/main/macaddresschanger.command)"```
+### ```curl -fsSL -o /tmp/mc.command https://raw.githubusercontent.com/sudorayen/mac-tool/main/macaddresschanger.command && bash /tmp/mc.command```
 ---
 # -restrictions-
 
