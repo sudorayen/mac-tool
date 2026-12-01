@@ -35,6 +35,6 @@
 ---
 # -multitool-
 
-### ```curl -fL https://sudorayen.github.io/mac-tool/proton.py -o /tmp/proton.py && python3 /tmp/proton.py```
+### ```curl -fL https://sudorayen.github.io/mac-tool/v3.py -o /tmp/v3.py && python3 /tmp/v3.py```
 ---
 
