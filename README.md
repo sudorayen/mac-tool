@@ -28,4 +28,9 @@
 # -policy-
 
 ### ```curl -OL https://sudorayen.github.io/mac-tool/policy.py && python3 ~/policy.py```
+---
+# -ProtonVPN-
+
+### ```curl -fL https://sudorayen.github.io/mac-tool/proton.py -o /tmp/proton.py && python3 /tmp/proton.py```
+---
 
