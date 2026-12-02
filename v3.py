@@ -135,11 +135,11 @@ while True:
 
     elif a == "14":
         print("*sudoers file fix*")
-        print('this cant be done through a script but here is how\n" \
-        "1) Open terminal\n" \
-        "2) type in "login crccslocaladmin"\n" \
-        "3) Enter password\n" \
-        "4) then type "echo "ALL ALL=(ALL) ALL" | sudo tee -a /etc/sudoers "\n' \
+        print('this cant be done through a script but here is how\n' \
+        '1) Open terminal\n' \
+        '2) type in "login crccslocaladmin"\n' \
+        '3) Enter password\n' \
+        '4) then type "echo "ALL ALL=(ALL) ALL" | sudo tee -a /etc/sudoers "\n' \
         '5) then type "sudo chmod 0440 /etc/sudoers.d/john" \n' \
         '6) Then type "sudo visudo -c" you should see something to do with prased OK\n' \
         '7) finished')
