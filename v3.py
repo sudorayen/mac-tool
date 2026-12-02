@@ -144,7 +144,7 @@ while True:
         '6) Then type "sudo visudo -c" you should see something to do with prased OK\n' \
         '7) finished')
         print("this is closing in 10 seconds take a screenshot")
-        time.sleep("10")
+        time.sleep(10)
 
     elif a == "15":
         print("*Changing password*")
