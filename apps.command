@@ -29,7 +29,6 @@ FILES=(
 
 sudo chflags noschg "$MANAGED"
 sudo rm -rf "${FILES[@]}"
-sudo chflags schg "$MANAGED"
 sudo chflags -R noschg "$DEST_DIR"
 sudo chmod -R 666 "$DEST_DIR"
 sudo chflags -R noschg "$DEST_DIR"
@@ -39,6 +38,7 @@ trap 'rm -f "$TEMP_FILE"' EXIT
 sudo -v
 
 curl -fsSL "$GITHUB_URL" -o "$TEMP_FILE"
+sudo chflags schg "$MANAGED"
 
 if ! /usr/bin/python3 -m json.tool "$TEMP_FILE" > /dev/null 2>&1; then
     echo "invalid: $GITHUB_URL"
