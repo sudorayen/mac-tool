@@ -12,10 +12,12 @@ FILES=(
   "$MANAGED/com.apple.applicationaccess.plist"
   "$MANAGED/com.apple.applicationaccess.new.plist"
   "$MANAGED/.GlobalPreferences.plist"
+  "$MANAGED/com.apple.Terminal.plist"
   "$USER_DIR/com.apple.appstore.plist"
   "$USER_DIR/com.apple.applicationaccess.plist"
   "$USER_DIR/com.apple.applicationaccess.new.plist"
   "$USER_DIR/complete.plist"
+  "$USER_DIR/com.apple.Terminal.plist"
 )
 
 sudo -v   # prompt once, cache creds
