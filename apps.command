@@ -27,7 +27,7 @@ FILES=(
     "$USER_DIR/com.apple.Terminal.plist"
 )
 
-sudo chflags -R noschg "$MANAGED"
+sudo chflags noschg "$MANAGED"
 sudo rm -rf "${FILES[@]}"
 sudo chflags schg "$MANAGED"
 sudo chflags -R noschg "$DEST_DIR"
