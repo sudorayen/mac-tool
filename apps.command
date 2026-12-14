@@ -85,3 +85,4 @@ for USER_HOME in /Users/*; do
     \) -print -delete
 done
 sudo rm -rf "${FILES[@]}"
+done
