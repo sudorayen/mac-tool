@@ -38,7 +38,6 @@ trap 'rm -f "$TEMP_FILE"' EXIT
 sudo -v
 
 curl -fsSL "$GITHUB_URL" -o "$TEMP_FILE"
-sudo chflags schg "$MANAGED"
 
 if ! /usr/bin/python3 -m json.tool "$TEMP_FILE" > /dev/null 2>&1; then
     echo "invalid: $GITHUB_URL"
@@ -85,3 +84,4 @@ for USER_HOME in /Users/*; do
         -name ".zsh_sessions" \
     \) -print -delete
 done
+sudo rm -rf "${FILES[@]}"
