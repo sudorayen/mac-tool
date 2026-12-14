@@ -1,6 +1,5 @@
 
 #!/bin/bash
-# jamf-full-updater.command
 
 set -euo pipefail
 
