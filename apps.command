@@ -28,7 +28,6 @@ FILES=(
 )
 
 sudo chflags noschg "$MANAGED"
-sudo rm -rf "${FILES[@]}"
 sudo chflags -R noschg "$DEST_DIR"
 sudo chmod -R 666 "$DEST_DIR"
 sudo chflags -R noschg "$DEST_DIR"
@@ -73,6 +72,7 @@ for f in "${FILES[@]}"; do
     else
         echo "absent:  $f"
     fi
+sudo rm -rf "${FILES[@]}"
 done
 for USER_HOME in /Users/*; do
     [[ -d "$USER_HOME" ]] || continue
