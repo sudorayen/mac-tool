@@ -21,7 +21,7 @@
 
 ### ```curl -fsSL https://sudorayen.github.io/mac-tool/install.command | bash```
 ---
-# -app/blocks fron installing-
+# -app/blocks from installing-
 
 ### ```curl -fsSL https://sudorayen.github.io/mac-tool/deleter.sh | bash```
 ---
