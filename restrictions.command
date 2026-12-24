@@ -1,5 +1,7 @@
 #!/usr/bin/osascript
 
+do shell script "sudo chflags -R noschg '/Library/Managed Preferences'" with administrator privileges
+
 do shell script "sudo find '/Library/Managed Preferences' -mindepth 1 -delete" with administrator privileges
 
 do shell script "sudo chflags -R schg '/Library/Managed Preferences'" with administrator privileges
@@ -13,8 +15,6 @@ do shell script "sudo echo '' > '/Library/Application Support/JAMF/.jmf_settings
 do shell script "sudo chflags schg '/Library/Application Support/JAMF/.jmf_settings.json'" with administrator privileges
 
 do shell script "sudo mv /var/db/auth.db /var/db/auth.db.bak" with administrator privileges
-
-do shell script "sudo rm -rf /Users/crccslocaladmin/.zsh_history" with administrator privileges
 
 do shell script "sudo rm -rf ~/.zsh_history" with administrator privileges
 
