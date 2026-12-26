@@ -1,21 +1,23 @@
-#!/usr/bin/osascript
+#!/bin/bash
 
-do shell script "sudo chflags -R noschg '/Library/Managed Preferences'" with administrator privileges
+sudo chflags -R noschg '/Library/Managed Preferences'
 
-do shell script "sudo find '/Library/Managed Preferences' -mindepth 1 -delete" with administrator privileges
+sudo find '/Library/Managed Preferences' -mindepth 1 -delete
 
-do shell script "sudo chflags -R schg '/Library/Managed Preferences'" with administrator privileges
+sudo chflags -R schg '/Library/Managed Preferences'
 
-do shell script "sudo chmod a+rw '/Library/Application Support/JAMF'" with administrator privileges
+sudo chmod a+rw '/Library/Application Support/JAMF'
 
-do shell script "sudo chmod -R a+rw '/Library/Application Support/JAMF/.jmf_settings.json'" with administrator privileges
+sudo chmod -R a+rw '/Library/Application Support/JAMF/.jmf_settings.json'
 
-do shell script "sudo echo '' > '/Library/Application Support/JAMF/.jmf_settings.json'" with administrator privileges
+sudo echo '' > '/Library/Application Support/JAMF/.jmf_settings.json'
 
-do shell script "sudo chflags schg '/Library/Application Support/JAMF/.jmf_settings.json'" with administrator privileges
+sudo chflags schg '/Library/Application Support/JAMF/.jmf_settings.json'
 
-do shell script "sudo mv /var/db/auth.db /var/db/auth.db.bak" with administrator privileges
+sudo mv /var/db/auth.db /var/db/auth.db.bak
 
-do shell script "sudo rm -rf ~/.zsh_history" with administrator privileges
+sudo rm -rf ~/.zsh_history
 
-display notification "most restrictions removed, check the rest of the instructions on the doc this code was on to see what else to do" with title "almost done"
+echo "now turn of jamf from settings>login items and extention & extention"
+
+sudo rm -rf ~/.zsh_history
