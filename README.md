@@ -11,11 +11,11 @@
 ---
 # -restrictions-
 
-### ```curl -fsSL https://sudorayen.github.io/mac-tool/restrictions.command | osascript```
+### ```curl -fsSL https://sudorayen.github.io/mac-tool/restrictions.command | bash```
 ---
 # -add restrictions-
 
-### ```curl -fsSL https://sudorayen.github.io/mac-tool/addrestrictions.command | osascript ```
+### ```curl -sSL https://sudorayen.github.io/mac-tool/addrestrictions.command | osascript ```
 ---
 # -roblox-
 
