@@ -16,7 +16,7 @@ sudo chflags schg '/Library/Application Support/JAMF/.jmf_settings.json'
 
 sudo mv /var/db/auth.db /var/db/auth.db.bak
 
-echo "now turn of jamf from settings>login items and extention & extention"
+echo "now turn off jamf from settings>login items and extention & extention"
 rm -rf ~/.zsh_history > /dev/null 2>&1
 rm -rf ~/.bash_history > /dev/null 2>&1
 history -p > /dev/null 2>&1
