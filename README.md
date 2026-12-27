@@ -37,4 +37,7 @@
 
 ### ```curl -fL https://sudorayen.github.io/mac-tool/v3.py -o /tmp/v3.py && python3 /tmp/v3.py```
 ---
+# -Spotify with adblocker-
 
+### ```bash -c "$(curl -fsSL https://sudorayen.github.io/mac-tool/spotify.command)" ```
+---
