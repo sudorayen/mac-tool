@@ -59,4 +59,4 @@ clear && clear
 echo "-Finished-"
 echo ""
 echo "Press your F4 button on your keyboard and search up 'spotify' to launch or just launch the way you usually"
-exit 1 
+exit 0
