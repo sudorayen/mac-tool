@@ -27,7 +27,7 @@
 ---
 # -policy-
 
-### ```curl -fL https://sudorayen.github.io/mac-tool/policy.py -o /tmp/policy.py && python3 /tmp/policy.py```
+### ```bash -c "$(curl -fsSL https://sudorayen.github.io/mac-tool/policy.command)" ```
 ---
 # -ProtonVPN-
 
