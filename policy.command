@@ -18,8 +18,7 @@ clear-all-history() {
   : > "${HISTFILE:-$HOME/.zsh_history}"
   fc -p
   unset HISTFILE
-  rm -rf $HOME/.zsh_sessions/*
-  clear && clear
+  rm -rf $HOME/.zsh_sessions/
 }
 clear-all-history
 EOF
